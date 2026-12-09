@@ -1,20 +1,20 @@
 {
-  "name": "physipy",
-  "package": "physipy",
-  "version": "1.0.0",
-  "title": "مكتبة physipy — مكتبة physipy للغة APL للغة APL",
-  "description": "مكتبة physipy للغة APL. كلمات عربية للغة APL تلف حزمة physipy.",
-  "entry": "physipy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "physipy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "physipy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-physipy"
+ "name": "physipy",
+ "package": "physipy",
+ "version": "1.0.0",
+ "title": "مكتبة physipy للغة APL",
+ "description": "مكتبة physipy للغة APL. كلمات عربية للغة APL تلف حزمة physipy.",
+ "entry": "physipy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "physipy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "physipy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-physipy"
 }
