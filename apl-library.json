@@ -3,7 +3,7 @@
  "package": "physipy",
  "version": "1.0.0",
  "title": "مكتبة physipy للغة APL",
- "description": "مكتبة physipy للغة APL. كلمات عربية للغة APL تلف حزمة physipy.",
+ "description": "التعامل مع الكميات الفيزيائية بأسماء عربية: الوحدات والأبعاد والتكامل.",
  "entry": "physipy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
